@@ -524,3 +524,100 @@
     padding: 0.3rem 0.6rem;
   }
 }
+
+/* ============================================================
+   AMOLED DARK MODE - SYLLABUS PAGE
+   ============================================================ */
+
+html[data-theme="dark"] .syllabus {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero section */
+html[data-theme="dark"] .syllabus-hero {
+  background: linear-gradient(135deg, #050505, #111111);
+}
+
+/* Hero text */
+html[data-theme="dark"] .syllabus-hero p {
+  color: #b3b3b3;
+}
+
+/* Hero statistics */
+html[data-theme="dark"] .hero-stat {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+/* Search and filters */
+html[data-theme="dark"] .search-filters {
+  background: #000000;
+  border-bottom-color: #262626;
+}
+
+html[data-theme="dark"] .search-input,
+html[data-theme="dark"] .filter-group select {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #262626;
+}
+
+html[data-theme="dark"] .search-input::placeholder {
+  color: #888888;
+}
+
+/* Results section */
+html[data-theme="dark"] .results {
+  background: #000000;
+}
+
+/* Syllabus cards */
+html[data-theme="dark"] .syllabus-card {
+  background: #121212;
+  border-color: #262626;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .syllabus-card:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.08);
+}
+
+/* Subject tags */
+html[data-theme="dark"] .subject-tag {
+  background: #1a1a1a;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+/* Card statistics */
+html[data-theme="dark"] .card-stats {
+  background: #080808;
+  border: 1px solid #262626;
+}
+
+/* No results */
+html[data-theme="dark"] .no-results {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+/* Buttons and links */
+html[data-theme="dark"] .btn-outline {
+  border-color: #00e5ff;
+  color: #00e5ff;
+}
+
+html[data-theme="dark"] .btn-outline:hover {
+  background: #00e5ff;
+  color: #000000;
+}
+
+/* Keyboard focus visibility */
+html[data-theme="dark"] .search-input:focus,
+html[data-theme="dark"] .filter-group select:focus,
+html[data-theme="dark"] .btn:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}

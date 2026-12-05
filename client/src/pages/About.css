@@ -871,3 +871,161 @@
     font-size: 1.8rem;
   }
 }
+
+
+
+
+
+/* ========================================
+   AMOLED DARK MODE - ABOUT PAGE
+   ======================================== */
+
+html[data-theme="dark"] .about {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero */
+html[data-theme="dark"] .about-hero {
+  background: linear-gradient(135deg, #000000, #101010);
+}
+
+html[data-theme="dark"] .hero-subtitle {
+  color: #b3b3b3;
+}
+
+/* Mission */
+html[data-theme="dark"] .mission,
+html[data-theme="dark"] .story,
+html[data-theme="dark"] .features-deep,
+html[data-theme="dark"] .values {
+  background: #000000;
+}
+
+html[data-theme="dark"] .mission-text h2,
+html[data-theme="dark"] .story h2,
+html[data-theme="dark"] .features-deep h2,
+html[data-theme="dark"] .values h2,
+html[data-theme="dark"] .story-card h3,
+html[data-theme="dark"] .feature-deep h3,
+html[data-theme="dark"] .value-item h3 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .mission-text p,
+html[data-theme="dark"] .story-card p,
+html[data-theme="dark"] .feature-deep p,
+html[data-theme="dark"] .value-item p,
+html[data-theme="dark"] .stat-text {
+  color: #b3b3b3;
+}
+
+/* Story Cards */
+html[data-theme="dark"] .story-card,
+html[data-theme="dark"] .feature-deep,
+html[data-theme="dark"] .value-item {
+  background: #121212;
+  color: #f8fafc;
+  border: 1px solid #262626;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .story-card:hover,
+html[data-theme="dark"] .feature-deep:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 10px 30px rgba(0, 229, 255, 0.08);
+}
+
+html[data-theme="dark"] .feature-deep ul li {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .feature-deep ul li::before {
+  color: #00e5ff;
+}
+
+/* Mission Stats */
+html[data-theme="dark"] .stat-num {
+  color: #00e5ff;
+}
+
+/* Values */
+html[data-theme="dark"] .value-item:hover {
+  background: linear-gradient(135deg, #00343b, #121212);
+  border-color: #00e5ff;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .value-item:hover p {
+  color: #e5e7eb;
+}
+
+/* Team */
+html[data-theme="dark"] .team {
+  background: linear-gradient(135deg, #050505, #111111);
+  border-top: 1px solid #262626;
+  border-bottom: 1px solid #262626;
+}
+
+html[data-theme="dark"] .team-description {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .team-stat {
+  background: #121212;
+  border: 1px solid #262626;
+  backdrop-filter: none;
+}
+
+html[data-theme="dark"] .team-stat-label {
+  color: #b3b3b3;
+}
+
+/* CTA */
+html[data-theme="dark"] .about-cta {
+  background: linear-gradient(135deg, #050505, #101010);
+  border-top: 1px solid #262626;
+}
+
+html[data-theme="dark"] .cta-content h2 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .cta-content p {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .btn-secondary {
+  border-color: #00e5ff;
+  color: #00e5ff;
+}
+
+html[data-theme="dark"] .btn-secondary:hover {
+  background: #00e5ff;
+  color: #000000;
+}
+
+html[data-theme="dark"] .btn-primary {
+  background: #00e5ff;
+  color: #000000;
+  box-shadow: 0 4px 15px rgba(0, 229, 255, 0.15);
+}
+
+html[data-theme="dark"] .btn-primary:hover {
+  background: #33eeff;
+  box-shadow: 0 8px 25px rgba(0, 229, 255, 0.25);
+}
+
+/* Keyboard Focus */
+html[data-theme="dark"] .about a:focus-visible,
+html[data-theme="dark"] .about button:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}
+
+/* Small Screen Overflow Protection */
+@media (max-width: 480px) {
+  html[data-theme="dark"] .about {
+    overflow-x: hidden;
+  }
+}

@@ -338,3 +338,158 @@
     justify-content: center; /* Center social icons */
   }
 }
+
+
+
+/* ========================================
+   AMOLED DARK MODE - FAQ PAGE
+   ======================================== */
+
+html[data-theme="dark"] .faq-page {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero */
+html[data-theme="dark"] .faq-page .hero {
+  background: linear-gradient(135deg, #000000, #101010);
+}
+
+html[data-theme="dark"] .faq-page .hero-title {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .faq-page .hero-subtitle {
+  color: #b3b3b3;
+}
+
+/* FAQ Section */
+html[data-theme="dark"] .faq-section {
+  background: #000000;
+}
+
+html[data-theme="dark"] .faq-page .section-title {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .faq-page .section-title::after {
+  background: #00e5ff;
+}
+
+/* FAQ Cards */
+html[data-theme="dark"] .faq-item,
+html[data-theme="dark"] .faq-item.active {
+  background: #121212;
+  border: 1px solid #262626;
+  border-left: 5px solid #333333;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .faq-item:hover,
+html[data-theme="dark"] .faq-item.active {
+  border-left-color: #00e5ff;
+}
+
+html[data-theme="dark"] .faq-question {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .faq-answer {
+  color: #b3b3b3;
+}
+
+/* Features */
+html[data-theme="dark"] .features-section {
+  background: #080808;
+  border: 1px solid #262626;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .features-list li {
+  background: #121212;
+  color: #f8fafc;
+  border: 1px solid #262626;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .features-list li:hover {
+  background: #00343b;
+  border-color: #00e5ff;
+}
+
+/* Contact Section */
+html[data-theme="dark"] .contact-section {
+  background: #080808;
+  border: 1px solid #262626;
+}
+
+html[data-theme="dark"] .contact-section p {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .contact-form input,
+html[data-theme="dark"] .contact-form textarea {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .contact-form input::placeholder,
+html[data-theme="dark"] .contact-form textarea::placeholder {
+  color: #888888;
+}
+
+html[data-theme="dark"] .contact-form input:focus,
+html[data-theme="dark"] .contact-form textarea:focus {
+  border-color: #00e5ff;
+  box-shadow: 0 0 6px rgba(0, 229, 255, 0.2);
+}
+
+html[data-theme="dark"] .contact-form button {
+  background: #00e5ff;
+  color: #000000;
+}
+
+html[data-theme="dark"] .contact-form button:hover {
+  background: #33eeff;
+}
+
+/* Footer */
+html[data-theme="dark"] .faq-page .footer {
+  background: #000000;
+  color: #f8fafc;
+  border-top: 1px solid #262626;
+}
+
+html[data-theme="dark"] .faq-page .footer h3,
+html[data-theme="dark"] .faq-page .footer h4 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .faq-page .footer p {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .faq-page .footer-links a,
+html[data-theme="dark"] .faq-page .social-icons a {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .faq-page .footer-links a:hover,
+html[data-theme="dark"] .faq-page .social-icons a:hover {
+  color: #00e5ff;
+}
+
+html[data-theme="dark"] .faq-page .footer-bottom {
+  border-top-color: #262626;
+  color: #888888;
+}
+
+/* Focus Accessibility */
+html[data-theme="dark"] .faq-page input:focus-visible,
+html[data-theme="dark"] .faq-page textarea:focus-visible,
+html[data-theme="dark"] .faq-page button:focus-visible,
+html[data-theme="dark"] .faq-page a:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}

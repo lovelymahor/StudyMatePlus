@@ -327,3 +327,178 @@ html[data-theme="dark"] .mindmap {
 .waypoint-node { display:flex; align-items:center; justify-content:center; width:28px; height:28px; }
 .waypoint-dot { width:18px; height:18px; border-radius:50%; background:#fff; border:2px solid var(--accent); box-shadow:0 4px 12px rgba(0,0,0,0.08); }
 .react-flow__handle { width:10px; height:10px; }
+
+
+
+/* ========================================
+   AMOLED DARK MODE - MIND MAP
+   ======================================== */
+
+html[data-theme="dark"] .mindmap {
+  --bg: #000000;
+  --text: #f8fafc;
+  --panel: #121212;
+  --border: #262626;
+  --accent: #00e5ff;
+
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Toolbar */
+html[data-theme="dark"] .mindmap .toolbar {
+  background: #080808;
+  border-bottom-color: #262626;
+}
+
+html[data-theme="dark"] .mindmap .toolbar .group {
+  border-right-color: #262626;
+}
+
+html[data-theme="dark"] .mindmap .toolbar button,
+html[data-theme="dark"] .mindmap .toolbar label.button {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .mindmap .toolbar button:hover,
+html[data-theme="dark"] .mindmap .toolbar label.button:hover {
+  background: #00343b;
+  border-color: #00e5ff;
+}
+
+/* Search */
+html[data-theme="dark"] .mindmap .search {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .mindmap .search::placeholder {
+  color: #888888;
+}
+
+/* Canvas */
+html[data-theme="dark"] .mindmap .canvas {
+  background: #000000;
+}
+
+/* Inspector */
+html[data-theme="dark"] .mindmap .inspector {
+  background: #080808;
+  color: #f8fafc;
+  border-left-color: #262626;
+}
+
+html[data-theme="dark"] .mindmap .inspector h3 {
+  color: #ffffff;
+}
+
+/* Form Fields */
+html[data-theme="dark"] .mindmap .field label {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .mindmap .field input[type="text"],
+html[data-theme="dark"] .mindmap .field select {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .mindmap .field input:focus,
+html[data-theme="dark"] .mindmap .field select:focus {
+  border-color: #00e5ff;
+}
+
+/* Buttons */
+html[data-theme="dark"] .mindmap .btn-primary {
+  background: #00e5ff;
+  color: #000000;
+}
+
+html[data-theme="dark"] .mindmap .btn-danger {
+  background: #ef476f;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .mindmap .btn-ghost {
+  color: #f8fafc;
+}
+
+/* Left Tools */
+html[data-theme="dark"] .mindmap .left-tools {
+  background: #121212;
+  border-color: #262626;
+}
+
+html[data-theme="dark"] .mindmap .left-tools h4 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .mindmap .left-tools button {
+  background: #080808;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .mindmap .left-tools button:hover,
+html[data-theme="dark"] .mindmap .left-tools button.active {
+  background: #00e5ff;
+  color: #000000;
+  border-color: #00e5ff;
+}
+
+/* Toast */
+html[data-theme="dark"] .mindmap .toast {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* React Flow Info Node */
+html[data-theme="dark"] .mindmap .react-flow__node-info .info-node,
+html[data-theme="dark"] .mindmap .info-node {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+/* Waypoints */
+html[data-theme="dark"] .mindmap .waypoint-dot {
+  background: #121212;
+  border-color: #00e5ff;
+}
+
+/* Inspector Toggle */
+html[data-theme="dark"] .mindmap .inspector-toggle {
+  background: #00e5ff;
+  color: #000000;
+}
+
+/* React Flow Controls */
+html[data-theme="dark"] .mindmap .react-flow__controls {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+html[data-theme="dark"] .mindmap .react-flow__controls-button {
+  background: #121212;
+  color: #f8fafc;
+  border-bottom-color: #262626;
+  fill: #f8fafc;
+}
+
+html[data-theme="dark"] .mindmap .react-flow__controls-button:hover {
+  background: #00343b;
+}
+
+/* Focus Accessibility */
+html[data-theme="dark"] .mindmap button:focus-visible,
+html[data-theme="dark"] .mindmap input:focus-visible,
+html[data-theme="dark"] .mindmap select:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}

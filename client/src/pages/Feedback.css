@@ -921,3 +921,178 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+
+
+/* ============================================================
+   AMOLED DARK MODE - FEEDBACK PAGE
+   ============================================================ */
+
+html[data-theme="dark"] .feedback {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero section */
+html[data-theme="dark"] .feedback-hero {
+  background: linear-gradient(135deg, #050505, #111111);
+}
+
+html[data-theme="dark"] .hero-subtitle {
+  color: #b3b3b3;
+}
+
+/* Statistics */
+html[data-theme="dark"] .feedback-stats {
+  background: #000000;
+}
+
+html[data-theme="dark"] .stat-item {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+html[data-theme="dark"] .stat-item:hover {
+  border-color: #00e5ff;
+}
+
+/* Filters */
+html[data-theme="dark"] .feedback-filters {
+  background: #000000;
+  border-bottom-color: #262626;
+}
+
+html[data-theme="dark"] .filter-select {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .results-count {
+  background: #121212;
+  color: #b3b3b3;
+  border: 1px solid #262626;
+}
+
+/* Feedback content */
+html[data-theme="dark"] .feedback-content {
+  background: #000000;
+}
+
+html[data-theme="dark"] .feedback-card {
+  background: #121212;
+  border-color: #262626;
+}
+
+html[data-theme="dark"] .feedback-card:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.08);
+}
+
+/* Student and subject details */
+html[data-theme="dark"] .student-name,
+html[data-theme="dark"] .subject-name,
+html[data-theme="dark"] .detail-section h5 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .detail-section p {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .subject-info {
+  border-bottom-color: #262626;
+}
+
+html[data-theme="dark"] .semester {
+  color: #00e5ff;
+}
+
+/* Difficulty and preparation time */
+html[data-theme="dark"] .prep-time {
+  background: #080808;
+  color: #b3b3b3;
+  border: 1px solid #262626;
+}
+
+/* Feedback information boxes */
+html[data-theme="dark"] .exam-pattern {
+  background: #080808;
+  border-left-color: #00e5ff;
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .study-tips {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+html[data-theme="dark"] .time-management {
+  background: rgba(245, 158, 11, 0.08);
+}
+
+/* CTA section */
+html[data-theme="dark"] .feedback-cta {
+  background: linear-gradient(135deg, #080808, #151515);
+  border-top: 1px solid #262626;
+}
+
+/* Modal */
+html[data-theme="dark"] .modal-overlay {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+html[data-theme="dark"] .modal-content {
+  background: #121212;
+  border: 1px solid #333333;
+}
+
+html[data-theme="dark"] .modal-content h2 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .close-button {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .form-group label {
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .form-group input,
+html[data-theme="dark"] .form-group select,
+html[data-theme="dark"] .form-group textarea {
+  background: #080808;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .form-group input::placeholder,
+html[data-theme="dark"] .form-group textarea::placeholder {
+  color: #888888;
+}
+
+html[data-theme="dark"] .status-message {
+  color: #00e5ff;
+}
+
+/* Loading spinner */
+html[data-theme="dark"] .loading-spinner {
+  border-color: #262626;
+  border-top-color: #00e5ff;
+}
+
+/* Accessibility focus */
+html[data-theme="dark"] .filter-select:focus,
+html[data-theme="dark"] .btn:focus-visible,
+html[data-theme="dark"] .form-group input:focus,
+html[data-theme="dark"] .form-group select:focus,
+html[data-theme="dark"] .form-group textarea:focus {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}
+
+html[data-theme="dark"] .feedback-card:focus-within {
+  border-color: #00e5ff;
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.1);
+}
