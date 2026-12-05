@@ -415,9 +415,9 @@ html[data-theme="dark"] .section-title { color: #ffffff; }
   padding: 5rem 0;
   background: var(--card);
 }
-
-html[data-theme="dark"] .how-it-works { background: #0d1a2d; }
-
+html[data-theme="dark"] .how-it-works {
+  background: #000000;
+}
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -451,7 +451,10 @@ html[data-theme="dark"] .how-it-works { background: #0d1a2d; }
   z-index: 1;
 }
 
-html[data-theme="dark"] .step { background: #101826; }
+html[data-theme="dark"] .step {
+  background: #121212;
+  border-color: #262626;
+}
 
 .step:hover {
   transform: translateY(-8px);
@@ -638,7 +641,9 @@ html[data-theme="dark"] .step { background: #101826; }
   text-align: center;
 }
 
-html[data-theme="dark"] .contributors { background: #0d1a2d; }
+html[data-theme="dark"] .contributors {
+  background: #000000;
+}
 
 .contributors-grid {
   display: flex;
@@ -700,7 +705,10 @@ html[data-theme="dark"] .contributors { background: #0d1a2d; }
   padding: 4rem 0 2rem;
 }
 
-html[data-theme="dark"] .footer { background: #07101c; }
+html[data-theme="dark"] .footer {
+  background: #000000;
+  border-top-color: #262626;
+}
 
 .footer-content {
   display: grid;
@@ -938,4 +946,19 @@ html[data-theme="dark"] .footer-section h4 { color: #fbbf24; }
   .container { padding: 0 1rem; }
   .btn { min-width: 170px; font-size: 0.95rem; }
   .feature-card, .step { padding: 1.5rem 1.25rem; }
+}
+/* AMOLED Dark Mode - Home Footer */
+html[data-theme="dark"] .footer-section p,
+html[data-theme="dark"] .footer-section a,
+html[data-theme="dark"] .footer-bottom {
+  color: #b3b3b3;
+}
+
+html[data-theme="dark"] .footer-section a:hover {
+  color: #00e5ff;
+}
+
+html[data-theme="dark"] .footer-section h3,
+html[data-theme="dark"] .footer-section h4 {
+  color: #ffffff;
 }

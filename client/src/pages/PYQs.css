@@ -207,3 +207,99 @@
     padding: 15px;
   }
 }
+
+
+
+
+
+
+
+/* ============================================================
+   AMOLED DARK MODE - PYQS PAGE
+   ============================================================ */
+
+html[data-theme="dark"] .pyqs-page {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero section */
+html[data-theme="dark"] .pyqs-hero {
+  background: #080808;
+  border: 1px solid #262626;
+}
+
+html[data-theme="dark"] .pyqs-hero h1 {
+  color: #ffffff;
+}
+
+/* Selection section */
+html[data-theme="dark"] .pyqs-selection {
+  background: #000000;
+}
+
+/* Form labels and dropdowns */
+html[data-theme="dark"] .form-group label {
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .form-group select {
+  background: #121212;
+  color: #f8fafc;
+  border: 1px solid #333333;
+}
+
+/* Results section */
+html[data-theme="dark"] .pyqs-results {
+  background: #000000;
+}
+
+html[data-theme="dark"] .pyqs-results-box h2 {
+  color: #ffffff;
+}
+
+/* PYQ cards */
+html[data-theme="dark"] .pyq-card {
+  background: #121212;
+  border: 1px solid #262626;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .pyq-card:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.08);
+}
+
+html[data-theme="dark"] .pyq-card h3 {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .pyq-card p {
+  color: #b3b3b3;
+}
+
+/* Download button */
+html[data-theme="dark"] .pyqs-download-btn {
+  background: #00e5ff;
+  color: #000000;
+  box-shadow: 0 4px 16px rgba(0, 229, 255, 0.12);
+}
+
+/* Card buttons */
+html[data-theme="dark"] .pyq-card button {
+  background: #00e5ff;
+  color: #000000;
+}
+
+/* Prompt text */
+html[data-theme="dark"] .prompt {
+  color: #b3b3b3;
+}
+
+/* Keyboard focus */
+html[data-theme="dark"] .form-group select:focus,
+html[data-theme="dark"] .pyq-card button:focus-visible,
+html[data-theme="dark"] .pyqs-download-btn:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}

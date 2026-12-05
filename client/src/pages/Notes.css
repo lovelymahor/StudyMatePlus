@@ -576,3 +576,120 @@
     gap: 1rem;
   }
 }
+
+
+/* ============================================================
+   AMOLED DARK MODE - NOTES PAGE
+   ============================================================ */
+
+html[data-theme="dark"] .notes {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero section */
+html[data-theme="dark"] .notes-hero {
+  background: linear-gradient(135deg, #050505, #111111);
+}
+
+html[data-theme="dark"] .notes-hero p {
+  color: #b3b3b3;
+}
+
+/* Hero statistics */
+html[data-theme="dark"] .hero-stat {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+/* Search and filters */
+html[data-theme="dark"] .search-filters {
+  background: #000000;
+  border-bottom-color: #262626;
+}
+
+html[data-theme="dark"] .search-input,
+html[data-theme="dark"] .filter-group select {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .search-input::placeholder {
+  color: #888888;
+}
+
+/* Results section */
+html[data-theme="dark"] .results {
+  background: #000000;
+}
+
+/* Note cards */
+html[data-theme="dark"] .note-card {
+  background: #121212;
+  border-color: #262626;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .note-card:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.08);
+}
+
+/* No results */
+html[data-theme="dark"] .no-results {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+/* Card statistics */
+html[data-theme="dark"] .card-stats {
+  background: #080808;
+  border: 1px solid #262626;
+}
+
+/* Upload section */
+html[data-theme="dark"] .upload-section {
+  background: #000000;
+  border-top-color: #262626;
+}
+
+html[data-theme="dark"] .upload-section p {
+  color: #b3b3b3;
+}
+
+/* Outline button */
+html[data-theme="dark"] .btn-outline {
+  border-color: #00e5ff;
+  color: #00e5ff;
+}
+
+html[data-theme="dark"] .btn-outline:hover {
+  background: #00e5ff;
+  color: #000000;
+}
+
+/* Modal */
+html[data-theme="dark"] .modal-content {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+/* Modal close button */
+html[data-theme="dark"] .close-btn:hover {
+  background: #00b8d4;
+}
+
+/* Filter hover */
+html[data-theme="dark"] .filter-group select:hover {
+  border-color: #00e5ff;
+}
+
+/* Keyboard focus */
+html[data-theme="dark"] .search-input:focus,
+html[data-theme="dark"] .filter-group select:focus,
+html[data-theme="dark"] .btn:focus-visible,
+html[data-theme="dark"] .close-btn:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}

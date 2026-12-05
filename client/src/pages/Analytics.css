@@ -335,3 +335,114 @@ button:hover {
     padding: 0.8rem 1rem;
   }
 }
+
+
+
+
+
+/* ========================================
+   AMOLED DARK MODE - ANALYTICS PAGE
+   ======================================== */
+
+/* Main Page */
+html[data-theme="dark"] .home {
+  background: #000000;
+  color: #f8fafc;
+}
+
+/* Hero Section */
+html[data-theme="dark"] .hero {
+  background: linear-gradient(135deg, #000000, #101010);
+}
+
+html[data-theme="dark"] .hero-content {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .hero-subtitle {
+  color: #b3b3b3;
+}
+
+/* Analytics Section */
+html[data-theme="dark"] .analytics-section {
+  background: #000000;
+}
+
+/* Chart Cards */
+html[data-theme="dark"] .chart-container {
+  background: #121212;
+  border: 1px solid #262626;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .chart-container h2 {
+  color: #ffffff;
+}
+
+/* Insights, Filters and Download */
+html[data-theme="dark"] .insights-section,
+html[data-theme="dark"] .filter-section,
+html[data-theme="dark"] .download-section {
+  background: #121212;
+  border: 1px solid #262626;
+  box-shadow: none;
+  color: #f8fafc;
+}
+
+html[data-theme="dark"] .insights-section:hover,
+html[data-theme="dark"] .filter-section:hover,
+html[data-theme="dark"] .download-section:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 20px rgba(0, 229, 255, 0.08);
+}
+
+html[data-theme="dark"] .insights-section h2,
+html[data-theme="dark"] .filter-section h2 {
+  color: #ffffff;
+  border-left-color: #00e5ff;
+}
+
+html[data-theme="dark"] .insights-section ul,
+html[data-theme="dark"] .insights-section ul li {
+  color: #b3b3b3;
+}
+
+/* Dropdowns */
+html[data-theme="dark"] .home select,
+html[data-theme="dark"] .filter-section select {
+  background: #121212;
+  color: #f8fafc;
+  border-color: #333333;
+}
+
+html[data-theme="dark"] .home select:focus,
+html[data-theme="dark"] .filter-section select:focus {
+  border-color: #00e5ff;
+  outline: none;
+}
+
+/* Download Button */
+html[data-theme="dark"] .download-btn {
+  background: #00e5ff;
+  color: #000000;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .download-btn:hover {
+  background: #33eeff;
+  filter: none;
+}
+
+/* Focus Accessibility */
+html[data-theme="dark"] .home select:focus-visible,
+html[data-theme="dark"] .home button:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  html[data-theme="dark"] .chart-container {
+    border-radius: 12px;
+  }
+}
